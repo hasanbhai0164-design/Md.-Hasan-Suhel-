@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md Hasan Suhel - Contact</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f7f7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .card {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 400px;
+            width: 90%;
+        }
+        h1 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+        p {
+            margin: 8px 0;
+            color: #555;
+        }
+        a {
+            color: #1a73e8;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Md Hasan Suhel</h1>
+        <p>📞 ফোন: 79779190</p>
+        <p>✉ ইমেইল: <a href="mailto:suhelhasan164@gmail.com">suhelhasan164@gmail.com</a></p>
+        <p>🌐 ফেসবুক: <a href="https://www.facebook.com/share/1JN3W6H2LF/" target="_blank">ফেসবুক প্রোফাইল</a></p>
+    </div>
+</body>
+</html>
